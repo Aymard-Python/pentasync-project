@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "name": "Primary", "slug": "primary", "color": "#d62828" },
+        { "name": "Dark", "slug": "dark", "color": "#111111" },
+        { "name": "Light", "slug": "light", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Body",
+          "slug": "body",
+          "fontFamily": "var(--body-font)"
+        },
+        {
+          "name": "Heading",
+          "slug": "heading",
+          "fontFamily": "var(--heading-font)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontSize": "16px",
+      "lineHeight": "1.8"
+    }
+  }
+}

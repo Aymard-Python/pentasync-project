@@ -1,0 +1,127 @@
+/*
+ GLOBAL GUTENBERG
+*/
+
+body {
+    font-family: var(--body-font);
+    color: var(--text-color);
+    background: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+    color: #111;
+    line-height: 1.2;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*
+ ALIGNEMENTS GUTENBERG
+*/
+
+.alignwide {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.alignfull {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+/*
+ BOUTONS GUTENBERG
+*/
+
+.wp-block-button__link,
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp {
+    border-radius: 50px !important;
+    padding: 14px 24px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+.wp-block-button__link {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.wp-block-button__link:hover {
+    opacity: 0.9;
+}
+
+/*
+ LIENS
+*/
+
+a {
+    color: var(--primary-color);
+    transition: 0.3s;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+
+/*
+ BLOCS GUTENBERG
+*/
+
+.wp-block-group,
+.wp-block-columns,
+.wp-block-image,
+.wp-block-paragraph {
+    margin-bottom: 25px;
+}
+
+
+/*
+ IMAGES
+*/
+
+.wp-block-image img {
+    border-radius: 12px;
+}
+
+
+/*
+ TABLEAUX
+*/
+
+.wp-block-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.wp-block-table td,
+.wp-block-table th {
+    padding: 12px;
+    border: 1px solid #eee;
+}
+
+
+/*
+  LISTES
+*/
+
+ul, ol {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+

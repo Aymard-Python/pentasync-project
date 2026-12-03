@@ -1,0 +1,147 @@
+/* ==========================================================================
+   PENTASYNC THEME - WOOCOMMERCE CUSTOM STYLES (ALIGNEMENT CHIRURGICAL)
+   ========================================================================== */
+
+/* 1. FOND DE PAGE & CONTENEURS */
+.post-type-archive-product, 
+.tax-product_cat,
+.woocommerce-page {
+    background-color: #0b0b0b;
+    color: #ffffff;
+}
+
+.woocommerce-products-header__title {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.woocommerce-result-count {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+}
+
+.woocommerce-ordering select {
+    background-color: #111111;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 18px;
+    border-radius: 8px;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* 2. FIX DE LA GRILLE PARENTE (Indispensable pour bloquer les hauteurs) */
+.woocommerce ul.products, 
+.woocommerce-page ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    gap: 24px !important;
+    align-items: stretch !important; /* Force toutes les cartes de la ligne à avoir STRICTEMENT la même hauteur */
+}
+
+.woocommerce ul.products::before, 
+.woocommerce ul.products::after {
+    display: none !important; /* Nettoie les vieux floats natifs de WooCommerce */
+}
+
+/* 3. STRUCTURE DE LA CARTE PRODUIT */
+.woocommerce ul.products li.product, 
+.woocommerce-page ul.products li.product {
+    background: #111111;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 16px;
+    text-align: left;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    
+    /* Configuration Flexbox interne */
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    margin: 0 !important; /* Laisse le grid gérer les espacements */
+    box-sizing: border-box !important;
+}
+
+.woocommerce ul.products li.product:hover, 
+.woocommerce-page ul.products li.product:hover {
+    transform: translateY(-6px);
+    border-color: #8b0000;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.woocommerce ul.products li.product img,
+.woocommerce-page ul.products li.product img {
+    border-radius: 10px;
+    margin-bottom: 18px;
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* 4. ZONE DU TITRE (HAUTEUR FLEXIBLE MAIS ASSURÉE) */
+.woocommerce ul.products li.product .woocommerce-loop-product__title,
+.woocommerce-page ul.products li.product .woocommerce-loop-product__title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0 8px 0;
+    padding: 0;
+    line-height: 1.4;
+    
+    /* Réserve l'espace pour absorber la différence de lignes */
+    min-height: 54px !important; 
+    display: flex !important;
+    align-items: center !important; 
+}
+
+/* 5. PRIX (LE VERROU QUI POUSSE LE BOUTON) */
+.woocommerce ul.products li.product .price,
+.woocommerce-page ul.products li.product .price {
+    color: #d62828;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 15px;
+    display: block;
+    
+    /* Effet ressort : repousse tout ce qui suit au pixel près vers le bas */
+    margin-top: auto !important; 
+}
+
+/* 6. BOUTON WHATSAPP */
+.woocommerce ul.products li.product .btn-hotel-whatsapp-loop,
+.woocommerce-page ul.products li.product .btn-hotel-whatsapp-loop {
+    background-color: transparent !important; 
+    color: #ffffff !important;
+    border: 2px solid #8b0000 !important; 
+    padding: 10px 20px !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    text-decoration: none !important; 
+    
+    display: inline-flex !important; 
+    width: fit-content !important; 
+    align-self: flex-start !important; 
+    
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important; 
+    
+    margin-top: 0 !important;
+    transition: all 0.3s ease-in-out !important;
+}
+
+.woocommerce ul.products li.product .btn-hotel-whatsapp-loop:hover,
+.woocommerce-page ul.products li.product .btn-hotel-whatsapp-loop:hover {
+    background-color: #8b0000 !important; 
+    color: #ffffff !important;
+    box-shadow: 0 5px 15px rgba(139, 0, 0, 0.4) !important;
+    transform: translateY(-2px) !important;
+}
